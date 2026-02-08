@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/global.css">
+    <script src="index.js" defer></script>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+    <!-- SIDEBAR -->
+    <nav>
+        <div class="sidebar">
+            <div class="nav-icons">
+                <a href="#" class="nav-icon">🏠</a>
+                <a href="#" class="nav-icon">🔍</a>
+                <a href="#" class="nav-icon">❤️</a>
+                <a href="#" class="nav-icon">⚡</a>
+            </div>
+            <div class="nav-bottom">
+                <a href="#" class="nav-icon">👤</a>
+                <a href="#" class="nav-icon">⚙️</a>
+                <a href="#" class="nav-icon">📦</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MENU -->
+    <header class="mobile-header">
+        <div class="logo">Esercizio</div>
+        <button calss="btn-menu">
+            <img class="menu" src="/assets/images/menu.png">
+        </button>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <section class="hero">
+            <h1>Il futuro del Web Design</h1>
+            <p class="hero-subtitle">Scopri le ultime tendenze e tecniche per creare esperienze digitali straordinarie</p>
+            <a href="#article" class="hero-btn">Leggi l'articolo</a>
+        </section>
+
+        <article id="article">
+            <div class="article-meta">
+                <div class="author-avatar">
+                    <img class="avatar" src="/assets/images/avatar.jpg">
+                </div>
+                <div class="author-info">
+                    <span class="author-name">Marco Rossi</span>
+                    <span class="article-date-time">15 Novembre 2025 ~ 8 min di lettura</span>
+                </div>
+            </div>
+
+            <div class="content">
+                <h2 class="article-title">L'evoluzione del CSS moderno</h2>
+                <p>
+                    Per molti anni il CSS è stato considerato un semplice linguaggio di supporto:
+                    utile per colorare, allineare e “abbellire” le pagine web, ma raramente visto
+                    come uno strumento potente o strategico. Oggi le cose sono cambiate radicalmente.
+                    Il <strong>CSS moderno</strong> è diventato un pilastro fondamentale dello
+                    sviluppo front-end, capace di gestire layout complessi, animazioni avanzate
+                    e componenti altamente riutilizzabili.
+                </p>
+
+                <h3>Dai layout rigidi al responsive design</h3>
+
+                <p>
+                    Agli inizi del web, i layout erano statici e spesso basati su tabelle.
+                    Con l’aumento della varietà di dispositivi — desktop, laptop, tablet,
+                    smartphone — è emersa l’esigenza di creare interfacce adattabili.
+                </p>
+
+                <p>
+                    È qui che il <strong>responsive design</strong> ha segnato una svolta,
+                    introducendo concetti come media query, layout fluidi e immagini flessibili.
+                    Per anni, però, il responsive design si è basato quasi esclusivamente sulle
+                    dimensioni del viewport, mostrando limiti evidenti nelle interfacce più complesse.
+                </p>
+
+                <h3>Flexbox e Grid: una nuova era per i layout</h3>
+
+                <p>
+                    L’introduzione di <strong>Flexbox</strong> ha semplificato enormemente la gestione
+                    dell’allineamento e della distribuzione degli elementi lungo un asse.
+                    Operazioni che prima richiedevano hack e soluzioni poco eleganti sono diventate
+                    immediate.
+                </p>
+
+                <p>
+                    Successivamente, <strong>CSS Grid</strong> ha portato un vero cambio di paradigma:
+                    per la prima volta, il CSS ha offerto un sistema bidimensionale pensato
+                    specificamente per costruire layout complessi, chiari e facilmente manutenibili.
+                </p>
+
+                <h3>Custom properties e design system</h3>
+
+                <p>
+                    Un’altra grande evoluzione è rappresentata dalle
+                    <strong>CSS Custom Properties</strong> (variabili CSS).
+                    Grazie a esse è possibile centralizzare colori, spaziature, font e valori
+                    ricorrenti, migliorando coerenza e flessibilità del codice.
+                </p>
+
+                <p>
+                    Questo approccio ha favorito la nascita dei <strong>design system</strong>,
+                    in cui il CSS diventa parte integrante dell’architettura del progetto.
+                </p>
+
+                <h3>Container Queries: componenti davvero modulari</h3>
+
+                <p>
+                    Una delle novità più importanti del CSS moderno è l’arrivo delle
+                    <strong>Container Queries</strong>. A differenza delle media query tradizionali,
+                    permettono ai componenti di adattarsi in base alle dimensioni del loro contenitore,
+                    e non del viewport.
+                </p>
+
+                <p>
+                    Questo consente di creare componenti realmente indipendenti e riutilizzabili,
+                    capaci di funzionare correttamente in contesti diversi senza CSS specifico
+                    per ogni scenario.
+                </p>
+
+                <h3>Il CSS oggi (e domani)</h3>
+
+                <p>
+                    Il CSS moderno non è più un linguaggio “secondario”. È potente, espressivo
+                    e in continua evoluzione. Funzionalità come <code>:has()</code>, il nesting
+                    nativo, animazioni avanzate e miglioramenti nell’accessibilità lo rendono
+                    sempre più centrale nello sviluppo web.
+                </p>
+
+                <p>
+                    Conoscere il CSS moderno significa scrivere codice più pulito, più solido
+                    e più duraturo, capace di crescere insieme ai progetti.
+                </p>
+            </div>
+
+            <!-- TAGS -->
+            <ul class="article-tags">
+                <li><a class="article-tag" href="#">CSS</a></li>
+                <li><a class="article-tag" href="#">Grid</a></li>
+                <li><a class="article-tag" href="#">Flexbox</a></li>
+                <li><a class="article-tag" href="#">Responsive</a></li>
+                <li><a class="article-tag" href="#">Web Design</a></li>
+            </ul>
+
+
+            <!-- NAVIGATION -->
+            <nav class="article-nav">
+                <a href="#" class="prev">
+                    <span class="label">← Precedente</span>
+                    <span class="title">Guida completa a Flexbox</span>
+                </a>
+
+                <a href="#" class="next">
+                    <span class="label">Successivo →</span>
+                    <span class="title">Container Queries in pratica</span>
+                </a>
+            </nav>
+        </article>
+    </main>
+
+</body>
+
+</html>
