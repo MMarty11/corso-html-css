@@ -7,7 +7,7 @@ Il progetto prevede la realizzazione di un blog per la visualizzazione di artico
 
 ---
 
-## 🎓 Corso Javascript
+## 🎓 Corsi HTML/CSS
 
 I corsi HTML e CSS seguiti sono dei corsi gratuiti online che trattano le basi dei linguaggi HTML e CSS.
 
